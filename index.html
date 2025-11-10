@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سبحات سامي المطيري</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="lg.jpg" width="100" alt="سبحات سامي" class="log">
+      </div>
+      <button class="menu-btn">☰</button>
+      <ul class="menu">
+        <li><a href="#home">الرئيسية</a></li>
+        <li class="dropdown">
+          <a href="#tasbeeh" class="dropbtn">السبح ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="#tasbeeh">حجر النار</a></li>
+            <li><a href="#tasbeeh">حجر السيلينيت</a></li>
+          </ul>
+        </li>
+        <li><a href="#offers">العروض</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#reviews">التقييمات</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="home" class="section">
+    <h1>مرحبًا بكم في متجر سبحات سامي المطيري</h1>
+    <p>نقدم لك سبحات فاخرة مصنوعة من أجود الأحجار الطبيعية، بتصميم أنيق ولمسة فريدة تناسب ذوق الرجل العصري.</p>
+  </section>
+  <section id="tasbeeh" class="section">
+    <h2>منتجاتنا</h2>
+    <div class="products">
+      <div class="product-card">
+        <img src="aq.jpg" alt="سبحة حجر النار">
+        <h3>سبحة حجر الفاترون</h3>
+        <p class="price">399 ر.س <span class="old">800 ر.س</span></p>
+      </div>
+      <div class="product-card">
+        <img src="sa.jpg" alt="سبحة حجر كهرمان الماني">
+        <h3>سبحة حجر السيلينيت</h3>
+        <p class="price">399 ر.س <span class="old">800 ر.س</span></p>
+      </div>
+      <div class="product-card">
+        <img src="saa.jpg" alt="سبحة حجر الكلايت باللون الاصفر">
+        <h3>سبحة حجر العقيق</h3>
+        <p class="price">350 ر.س <span class="old">700 ر.س</span></p>
+      </div>
+      <div class="product-card">
+       <img src="sz.jpg" alt="سبحة حجر خشب الكوك">
+        <h3>سبحة حجر الفيروز</h3>
+        <p class="price">450 ر.س <span class="old">900 ر.س</span></p>
+      </div>
+      <div class="product-card">
+        <img src="aq.jpg" alt="سبحة بلون كحلي  وبأحجار الفاترون02">
+        <h3>سبحة الكرستال</h3>
+        <p class="price">500 ر.س <span class="old">1000 ر.س</span></p>
+      </div>
+      <div class="product-card">
+        <img src="ss.jpg" alt="سبحة عين النمر ">
+        <h3>سبحة عين النمر  </h3>
+        <p class="price">380 ر.س <span class="old">760 ر.س</span></p>
+      </div>
+      <div class="product-card">
+        <img src="ll.jpg" alt="سبحة حجر بالفضه">
+        <h3>سبحة حجر  بالفضه </h3>
+        <p class="price">420 ر.س <span class="old">840 ر.س</span></p>
+      </div>
+      <div class="product-card">
+        <img src="bb.jpg" alt="سبحة حجر الشمس">
+        <h3>سبحة حجر  الشمس</h3>
+        <p class="price">470 ر.س <span class="old">940 ر.س</span></p>
+      </div>
+    </div>
+  </section>
+  <section id="offers" class="section">
+    <h2>عروضنا الخاصة</h2>
+    <p>خصم 50٪ على جميع السبح لفترة محدودة!</p>
+  </section>
+  <section id="about" class="section">
+    <h2>من نحن</h2>
+    <p>نحن متجر متخصص في السبح الرجالية الفاخرة. نؤمن أن السبحة ليست مجرد قطعة إكسسوار، بل تعبير عن الذوق والفخامة.</p>
+  </section>
+  <section id="reviews" class="section">
+    <h2>آراء العملاء</h2>
+    <blockquote>✨ سبحة فخمة جدًا، التغليف راقٍ والتفاصيل دقيقة. – عبدالعزيز</blockquote>
+    <blockquote>💎 جودة الأحجار ممتازة وسرعة التوصيل رائعة. – خالد</blockquote>
+  </section>
+  <section id="contact" class="section contact">
+    <h2>تواصل معنا</h2>
+    <p>سامي المطيري</p>
+    <p>📞 0500713979</p>
+    <p>يسعدنا تواصلك لأي استفسار أو طلب خاص.</p>
+  </section>
+  <footer>
+    <p>© 2025 سبحات سامي المطيري – جميع الحقوق محفوظة</p>
+  </footer>
+  <script>
+    const menuBtn = document.querySelector('.menu-btn');
+    const menu = document.querySelector('.menu');
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
